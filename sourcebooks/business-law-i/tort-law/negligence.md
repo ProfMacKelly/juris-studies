@@ -1,28 +1,26 @@
 # Negligence
 
-Negligence is concerned with a failure to exercise legally required care, rather than requiring an intent to cause harm. A person may be liable in negligence when a breach of a duty of care causes legally recognized harm to another.
+Everyone has the duty to act reasonably and to exercise a reasonable amount of care in their dealings and interactions with others. Conduct that fails to adhere to that duty without the the intent to cause harm is negligent conduct. Negligence is distinguished from an intentional tort because of negligence's lack of intent to cause harm. However, as noted below, a person is not liable for their conduct merely because it was negligent.
 
-The definition of negligence is purposefully broad. **Negligence** is the failure to exercise the standard of care that a reasonably prudent person would have exercised in similar circumstances, unless a different legal standard applies. This legal standard is designed to protect people from unreasonable risks of harm.
+Because of widely varying circumstances in any given case, the courts define negligence broadly: The failure to exercise the standard of care that a reasonably prudent person would have exercised in the same or substantially similar situation. This standard is to protect people against unreasonable risk of harm.
 
-To succeed on a negligence claim, a plaintiff generally must establish the following:
+To liability for a negligence claim, a plaintiff generally must establish the following:
 
-1. The defendant owed a legally recognized duty of care;
+1. The defendant owed a duty of care (i.e., a duty the courts recognize);
 2. The defendant breached that duty;
-3. The breach was a factual (actual) cause of the plaintiff’s harm;
-4. The harm was within the legally recognized scope of liability (often called proximate cause); and
+3. The defendant’s conduct was the actual cause of the plaintiff’s injuries;
+4. The defendant’s conduct was the proximate cause of the plaintiff’s injuries; and
 5. The plaintiff suffered legally recognized harm.
 
-Some jurisdictions group factual and proximate causation together as a single element, and jurisdictions differ in how they analyze duty and limitations on liability. These five inquiries are a general teaching framework, not a statement of the precise law of every state. Even when the required elements are established, applicable defenses can reduce or bar recovery.
+Even when the required elements are established, applicable defenses can reduce or bar recovery, which is discussed later.
 
 ### Duty of Care
 
-First, identify the duty of care imposed by the applicable law. A person whose activities create risks to others generally must exercise reasonable care. For example, drivers must exercise reasonable care in their operation of vehicles to protect other drivers and pedestrians. Special relationships, such as a physician-patient relationship, can also give rise to duties. A **fiduciary duty** is a distinct obligation arising from certain relationships of trust and confidence; it should not be treated as synonymous with the ordinary duty of care in negligence.
+A plaintiff must demonstrate that the defendant owed it a duty of care. The general rule is that people are free to act any way they want, as long as they do not harm others. This means strangers are generally not responsible for caring for each other unless a special relationship exists. For example, parents owe their children a duty of care and doctors owe their patients a duty of care because of their underlying relationship. In a business context, businesses owe a duty of care to their customers and managers owe a duty of care to their employees. Some business relationships involve a **fiduciary duty**, which is a duty to act with the utmost faith, trust, and candor towards another. Doctors, lawyers, accountants, and corporate officers all have fiduciary duties towards their patients, clients, and shareholders.
 
-There is generally a distinction between creating a risk and merely failing to intervene to protect someone from an existing danger. A bystander ordinarily has no general common-law duty to rescue a stranger solely because the stranger needs help. However, a special relationship, creation of the risk, voluntary undertaking, statute, or other applicable rule may create an obligation to act. Reporting and assistance requirements can also arise under statutes. For example, [Wis. Stat. § 940.34](https://law.justia.com/codes/wisconsin/chapter-940/section-940-34/) requires assistance or reporting in certain circumstances involving a known crime and a victim exposed to bodily harm, subject to statutory exceptions. This is not a general duty to report every accident, and a statutory obligation does not by itself establish civil liability.
+It is important to understand that individuals and businesses owe a general duty to the community as a whole. Drivers, for example, owe other drivers and pedestrians a duty of care not to cause accidents. However, drivers are not required to report accidents or to stop and help others when they are not involved because they do not owe a duty of care to strangers. 
 
-In a business context, a business may owe duties to customers concerning safety on its premises and, under certain circumstances, foreseeable criminal acts of third parties. Whether a duty exists and what reasonable precautions are required depend on the applicable law, the relationship, the nature of the risk, and the facts. A business is not an insurer of customer safety.
-
-There are many ways for customers to be injured in retail stores, including objects falling from shelves, spilled liquids, and icy entryways. A store's response to a hazardous condition it knows or reasonably should know about may be relevant to whether it exercised reasonable care. Depending on the circumstances, reasonable precautions may include an effective warning, inspection, repair, or removal of the hazard.
+On a business's premises, businesses owe customers a duty to warn them of foreseeable safety risks (and under certain circumstances, foreseeable criminal acts of third parties). There are many ways for customers to be injured in retail stores, including objects falling from shelves, spilled liquids, and icy entryways. A store's response to a hazardous condition it knows or reasonably should know about may be relevant to whether it exercised reasonable care. Depending on the circumstances, reasonable precautions may include an effective warning, inspection, repair, or removal of the hazard.
 
 Jurisdictions do not all define duty in the same way. For example, Wisconsin generally analyzes whether conduct created an unreasonable risk of harm and limits liability through public-policy considerations, rather than requiring that the risk be foreseeable to a particular plaintiff. See [*Alvarado v. Sersch* (Wis. 2003)](https://www.wicourts.gov/html/sc/01/01-1715.htm) and [*Rockweit v. Senecal* (Wis. 1995)](https://www.wicourts.gov/sc/opinions/93/pdf/93-1130.pdf).
 
