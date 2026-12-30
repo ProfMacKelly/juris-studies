@@ -43,3 +43,7 @@
 - Use the computer's Git credential manager or an authorized application sign-in. Keep credentials out of repository files, commits, and chat messages.
 - Folder access, GitHub authentication, network permission, connector authorization, and GitBook permissions are separate. State which capability was actually tested.
 - Validate write access with a task branch and review request; do not use the synced `main` branch for an access test.
+
+## Repository quality checks (Phase 4C)
+
+Run `python -m unittest discover -s scripts -p 'test_check_gitbook.py' -v` and `python scripts/check_gitbook.py` from a Git checkout. The same read-only commands run on PRs to main, main pushes and manual dispatch in [Textbook quality checks](.github/workflows/textbook-quality.yml). Missing case-sensitive tracked SUMMARY targets and unreadable navigable pages fail the check. Duplicate navigation targets, simple relative Markdown links, possible undefined footnotes and unbalanced GitBook hints are advisory, not automatic corrections. The limited parser does not verify rendered heading fragments, HTML assets, reusable-content IDs, external URLs, legal accuracy or GitBook sync. Review the warnings in the affected pages and use the existing manual checklist. This does not change navigation or publication settings.
