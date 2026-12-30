@@ -1,10 +1,10 @@
 # Negligence
 
-Everyone has the duty to act reasonably and to exercise a reasonable amount of care in their dealings and interactions with others. Conduct that fails to adhere to that duty without the the intent to cause harm is negligent conduct. Negligence is distinguished from an intentional tort because of negligence's lack of intent to cause harm. However, as noted below, a person is not liable for their conduct merely because it was negligent.
+Everyone has the duty to act reasonably and to exercise a reasonable amount of care in their dealings and interactions with others. Conduct that fails to adhere to that duty without the intent to cause harm is negligent conduct. Negligence is distinguished from an intentional tort because of negligence's lack of intent to cause harm. However, as noted below, a person is not liable for their conduct merely because it was negligent.
 
 Because of widely varying circumstances in any given case, the courts define negligence broadly: The failure to exercise the standard of care that a reasonably prudent person would have exercised in the same or substantially similar situation. This standard is to protect people against unreasonable risk of harm.
 
-To liability for a negligence claim, a plaintiff generally must establish the following:
+To establish liability for a negligence claim, a plaintiff generally must establish the following:
 
 1. The defendant owed a duty of care (i.e., a duty the courts recognize);
 2. The defendant breached that duty;
