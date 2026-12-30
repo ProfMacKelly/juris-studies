@@ -14,6 +14,11 @@ To establish liability for a negligence claim, a plaintiff generally must establ
 
 Even when the required elements are established, applicable defenses can reduce or bar recovery, which is discussed later.
 
+**Related learning resources**
+
+- Practice: [Negligence decision tree](https://profmackelly.github.io/exercises/#/duty)
+- Review: [Negligence & Products Liability slides](https://profmackelly.github.io/slides/slidev-deck/)
+
 ### Duty of Care
 
 A plaintiff must demonstrate that the defendant owed it a duty of care. The general rule is that people are free to act any way they want, as long as they do not harm others. This means strangers are generally not responsible for caring for each other unless a special relationship exists. For example, parents owe their children a duty of care and doctors owe their patients a duty of care because of their underlying relationship. In a business context, businesses owe a duty of care to their customers and managers owe a duty of care to their employees. Some business relationships involve a **fiduciary duty**, which is a duty to act with the utmost faith, trust, and candor towards another. Doctors, lawyers, accountants, and corporate officers all have fiduciary duties towards their patients, clients, and shareholders.
